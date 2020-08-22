@@ -13,10 +13,6 @@ Takes a directory of decomposed (see above) files as input and creates a pandas 
 **binaryData(X, threshold)**
 Pass in a features DataFrame and a threshold value. The DataFrame will be iterated through cell by cell and if a given value is less than the threshold value then it will be assigned a "0", if it is above it will be assigned a "1".
 
-
-
-
-
 **_Machine Learning methods_**
 
 **pca(X, Y, targets=['CRC','control'], colors=['r','b'])**
