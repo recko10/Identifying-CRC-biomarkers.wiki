@@ -32,7 +32,7 @@ Generates a scree plot.
 Creates an SFM which as input takes any classifier and its training data. This will output the most influential features in the input model.
 
 **correlationMatrix(self, d, Y_train)**
-Generates a correlation matrix. This is useful for seeing relationships between features. The method automatically performs feature selection on the input data.
+Generates a correlation matrix. This is useful for seeing relationships between features. Feature selection is automatically performed on the input data.
 
 **randomForest(X_train, X_test, Y_train, Y_test, multi_class=False)**
 Trains and predicts using a random forest classifier. If the prediction is multi-class the user can set the optional parameter "multi_class = True". This method will return an accuracy score, a confusion matrix, an AUROC score, and a classification report with precision, recall, and other useful information.
