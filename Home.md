@@ -19,7 +19,7 @@ Pass in a features DataFrame and a threshold value. The DataFrame will be iterat
 Performs principal component analysis and plots the principal components. Targets and colors can be optionally specified.
 
 **pcaHeatmap(pca, x, eigenThreshold)**
-Uses singular value decomposition to identify the most influential features on the principal components. The user MUST specify an "eigenthreshold".
+Uses singular value decomposition to identify the most influential features on the principal components. The user MUST specify an "eigenthreshold". A heat map depicting the strength of the influences will be generated.
 
 **tsne(X, Y, targets=['CRC','control'], colors=['r','b'])**
 Performs TSNE (t-distributed stochastic neighbor embedding). Targets and colors can be optionally specified. Uses the Barnes-Hut approximation  O(n*log(n)) as opposed to an exact method O(n^2).
