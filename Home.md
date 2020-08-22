@@ -2,7 +2,7 @@
 
 _**Preprocessing:**_
 
-The preprocessing methods are thoroughly commented in the code, so I will only review the high level processes here.
+The preprocessing methods are thoroughly commented in the code, so I will only go over the high level processes here.
 
 **decompose(path='', out='', dataframe=None)**
 The decompose() method takes a curatedMetagenomicData (CMD) taxonomic abundance file as input and splits each of the samples up so that each sample has its own taxonomic abundance file. Please specify the path to the CMD file and an output directory for the files to be stored. Optionally, one can also pass in a pandas DataFrame of the CMD file.
