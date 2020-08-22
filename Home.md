@@ -17,7 +17,7 @@ Pass in a features DataFrame and a threshold value. The DataFrame will be iterat
 **_Machine Learning methods_**
 
 **pca(X, Y, targets=['CRC','control'], colors=['r','b'])**
-Performs principal component analysis and plots the principal components. Targets and colors and be optionally specified.
+Performs principal component analysis and plots the principal components. Targets can colors and be optionally specified.
 
 **pcaHeatmap(pca, x, eigenThreshold)**
 Using singular value decomposition to identify the most influential features on the principle components. The user MUST specify an "eigenthreshold".
