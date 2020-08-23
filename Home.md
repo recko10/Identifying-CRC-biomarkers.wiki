@@ -1,6 +1,6 @@
 **Documentation**
 
-_**Preprocessing:**_
+_**Preprocessing**_
 
 All of the below methods are thoroughly commented in the code, so I will only go over the high level processes here.
 
